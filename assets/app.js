@@ -36,10 +36,10 @@
       <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
         <stop offset="0" stop-color="hsl(${hue},55%,16%)"/><stop offset="1" stop-color="#1B1F1E"/></linearGradient></defs>
       <rect width="100%" height="100%" fill="url(#g)"/>
-      <g stroke="rgba(184,255,44,.18)" stroke-width="2">${Array.from({ length: 6 }, (_, k) =>
+      <g stroke="rgba(169,201,176,.18)" stroke-width="2">${Array.from({ length: 6 }, (_, k) =>
         `<line x1="${-200 + k * 90}" y1="${h}" x2="${200 + k * 90 + w * .4}" y2="0"/>`).join("")}</g>
       <text x="${w / 2}" y="${h / 2 + Math.min(w, h) / 14}" text-anchor="middle" font-family="Arial Black,Arial" font-weight="900" font-size="${Math.round(Math.min(w, h) / 5)}" fill="rgba(238,242,236,.9)">${label.toUpperCase()}</text>
-      <text x="${w / 2}" y="${h / 2 + Math.min(w, h) / 14 + 50}" text-anchor="middle" font-family="Arial" font-size="26" fill="#B8FF2C">Exempelbild ${String(i + 1).padStart(2, "0")}</text>
+      <text x="${w / 2}" y="${h / 2 + Math.min(w, h) / 14 + 50}" text-anchor="middle" font-family="Arial" font-size="26" fill="#A9C9B0">Exempelbild ${String(i + 1).padStart(2, "0")}</text>
     </svg>`;
     return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
   }

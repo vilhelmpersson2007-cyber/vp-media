@@ -4,7 +4,7 @@
   --bg-2: #1B1F1E;
   --green: #0F3B2B;       /* mörkgrön */
   --green-2: #15513B;
-  --accent: #B8FF2C;      /* färgstark lime */
+  --accent: #A9C9B0;      /* dämpad salviagrön */
   --text: #EEF2EC;
   --muted: #8E9A93;
   --line: rgba(238, 242, 236, .12);
@@ -90,7 +90,7 @@ img { display: block; max-width: 100%; }
   position: absolute; left: 4%; top: 46%; max-width: 420px;
   text-transform: uppercase; font: 600 clamp(14px, 1.3vw, 19px)/1.45 var(--display); letter-spacing: .01em;
 }
-.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); margin-right: 12px; vertical-align: middle; box-shadow: 0 0 0 6px rgba(184,255,44,.15); }
+.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); margin-right: 12px; vertical-align: middle; box-shadow: 0 0 0 6px rgba(169,201,176,.15); }
 
 .hero-bottom { position: absolute; left: 4%; bottom: 5%; }
 .year { font: 600 clamp(18px, 1.8vw, 26px) var(--display); }
@@ -192,7 +192,7 @@ h2 { word-spacing: .08em; font: 900 clamp(48px, 8vw, 128px)/.9 var(--display); l
   display: grid; grid-template-columns: 90px 1fr 1.2fr; gap: 24px; align-items: center;
   padding: 36px 0; border-bottom: 1px solid var(--line); transition: padding .4s, background .4s;
 }
-.services li:hover { padding-left: 20px; background: linear-gradient(90deg, rgba(184,255,44,.06), transparent 60%); }
+.services li:hover { padding-left: 20px; background: linear-gradient(90deg, rgba(169,201,176,.06), transparent 60%); }
 .services .num { font: 500 14px var(--body); color: var(--accent); }
 .services h3 { font: 900 clamp(32px, 4.5vw, 72px)/1 var(--display); letter-spacing: -.04em; text-transform: uppercase; }
 .services p { color: var(--muted); max-width: 46ch; }
@@ -204,7 +204,7 @@ h2 { word-spacing: .08em; font: 900 clamp(48px, 8vw, 128px)/.9 var(--display); l
   padding: 14px 26px; font: 700 16px var(--display); transition: transform .25s, box-shadow .25s;
 }
 .btn span { transition: transform .3s; }
-.btn:hover { transform: translateY(-2px); box-shadow: 0 12px 30px -10px rgba(184,255,44,.5); }
+.btn:hover { transform: translateY(-2px); box-shadow: 0 12px 30px -10px rgba(169,201,176,.5); }
 .btn:hover span { transform: rotate(45deg); }
 .btn-big { padding: 18px 34px; font-size: 18px; justify-self: start; }
 .btn:disabled { opacity: .6; cursor: wait; }
