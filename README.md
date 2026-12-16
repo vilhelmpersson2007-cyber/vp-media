@@ -2,7 +2,8 @@
 
 Portfoliosida för VP Media (sport- och bilfoto). Statisk sida som publiceras gratis via GitHub Pages.
 
-**Live:** https://vilhelmpersson2007-cyber.github.io/vp-media/
+**Live:** https://vpmediafoto.se (domänen köpt 2026-12-16, kopplas via Settings → Pages → Custom domain)
+Reservadress: https://vilhelmpersson2007-cyber.github.io/vp-media/
 
 ## Status (2026-12-16)
 
@@ -22,7 +23,7 @@ Klart:
 4. [ ] Skicka en testförfrågan via formuläret och klicka på **Activate** i mejlet från FormSubmit. Byt eventuellt e-postadressen i `FORM_ENDPOINT` mot den slumpade kod som FormSubmit skickar.
 5. [ ] Lägg in riktiga bilder (se [LAGG-IN-BILDER.md](LAGG-IN-BILDER.md)). Exempelbilderna försvinner automatiskt.
 6. [ ] Gå igenom texten under Om mig, och lägg till namn om du vill.
-7. [ ] Valfritt: egen domän, t.ex. vpmedia.se.
+7. [ ] Egen domän vpmediafoto.se: lägg in DNS-poster hos leverantören (A @ 185.199.108–111.153, CNAME www → vilhelmpersson2007-cyber.github.io), sätt Custom domain i Settings → Pages och kryssa i Enforce HTTPS.
 
 ## Struktur
 
