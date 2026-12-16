@@ -23,7 +23,12 @@ Klart:
 4. [ ] Skicka en testförfrågan via formuläret och klicka på **Activate** i mejlet från FormSubmit. Byt eventuellt e-postadressen i `FORM_ENDPOINT` mot den slumpade kod som FormSubmit skickar.
 5. [ ] Lägg in riktiga bilder (se [LAGG-IN-BILDER.md](LAGG-IN-BILDER.md)). Exempelbilderna försvinner automatiskt.
 6. [ ] Gå igenom texten under Om mig, och lägg till namn om du vill.
-7. [ ] Egen domän vpmediafoto.se: lägg in DNS-poster hos leverantören (A @ 185.199.108–111.153, CNAME www → vilhelmpersson2007-cyber.github.io), sätt Custom domain i Settings → Pages och kryssa i Enforce HTTPS.
+7. [ ] Egen domän vpmediafoto.se (köpt och betald hos Loopia 2026-12-16):
+   - [x] Loopia: DNS-pekning typ A → 185.199.108.153, "Synkronisera www" ikryssat.
+   - [x] GitHub: Custom domain = vpmediafoto.se inlagd i Settings → Pages.
+   - [ ] Vänta tills .se-registret har publicerat domänen (den svarade "finns inte" 2026-12-16 kl. ~10:30).
+   - [ ] Settings → Pages → Check again, och sedan Enforce HTTPS.
+   - [ ] Kontrollera att https://vpmediafoto.se visar sidan.
 
 ## Struktur
 
