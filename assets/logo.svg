@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="VP Media">
+  <rect width="64" height="64" rx="14" fill="#0F3B2B"/>
+  <g transform="translate(4 0) skewX(-12)" fill="#B8FF2C" transform-origin="32 32">
+    <polygon points="6,14 15,14 20,34 25,14 34,14 25,50 15,50"/>
+    <path fill-rule="evenodd" d="M36 14H49a11.5 11.5 0 0 1 0 23H44V50H36Z M44 21V30H48.5a4.5 4.5 0 0 0 0-9Z"/>
+  </g>
+</svg>
