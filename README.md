@@ -26,7 +26,7 @@ Klart:
 7. [ ] Egen domän vpmediafoto.se (köpt och betald hos Loopia 2026-12-16):
    - [x] Loopia: DNS-pekning typ A → 185.199.108.153, "Synkronisera www" ikryssat.
    - [x] GitHub: Custom domain = vpmediafoto.se inlagd i Settings → Pages.
-   - [ ] Vänta tills .se-registret har publicerat domänen (den svarade "finns inte" 2026-12-16 kl. ~10:30).
+   - [x] Domänen är publicerad och pekar rätt (kontrollerat 2026-12-16 13:15 UTC, http fungerar).
    - [ ] Settings → Pages → Check again, och sedan Enforce HTTPS.
    - [ ] Kontrollera att https://vpmediafoto.se visar sidan.
 
